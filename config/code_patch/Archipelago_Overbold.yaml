@@ -54,10 +54,7 @@ gml_Object_o30_Game_Other_10:
 # 21 id for better sales (discounting 100 like vanilla instead of 50)
   - type: append
     code: |-
-      if (has_item(21))
-        SALE_DISCOUNT = 100;
-      else
-        SALE_DISCOUNT = 50;
+      SALE_DISCOUNT = 50 + (get_item_count(21) * 50);
 #make sales and hikes not hit unavailable gear
   - type: findreplace
     find: |-
@@ -94,7 +91,7 @@ gml_Object_o30_Game_Draw_0:
        && gear_available[g] == true
        
 #get checks after every wave for your max achieved prize
-#locations 1-20 are prize locations
+#locations 1-16 are prize locations
 #locations 21-28 are round locations
 gml_Object_o30_Game_Other_17:
   - type: findappend
@@ -102,7 +99,7 @@ gml_Object_o30_Game_Other_17:
       prizeDisplay = 0;
     code: |-
       collect_location(lvl + 20);
-      var tempPrize = prize / 100;
+      var tempPrize = min(prize / 100, 16);
       for (i = 1; i <= tempPrize; i++)
       {
         collect_location(i);
