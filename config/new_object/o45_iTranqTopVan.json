@@ -1,0 +1,11 @@
+{
+  "Sprite": "s45_iDartsVan",
+  "Parent": "null",
+  "TextureMaskID": null,
+  "CollisionShape": "Circle",
+  "IsVisible": true,
+  "IsSolid": false,
+  "IsPersistent": false,
+  "UsesPhysics": false,
+  "IsSensor": false
+}
