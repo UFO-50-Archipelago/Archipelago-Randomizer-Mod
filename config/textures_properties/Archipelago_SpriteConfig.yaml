@@ -414,3 +414,178 @@ sSaveIconArchipelago:
   bbox_top: 0
   sepmasks: 0
 
+s45_DimSum:
+  frames: 1
+  x: 8
+  y: 8
+  transparent: false
+  smooth: false
+  preload: false
+  speed_type: 1
+  frame_speed: 1
+  bounding_box_type: 0
+  bbox_left: 0
+  bbox_right: 15
+  bbox_bottom: 15
+  bbox_top: 0
+  sepmasks: 0
+
+s45_iBullets:
+  frames: 1
+  x: 0
+  y: 0
+  transparent: false
+  smooth: false
+  preload: false
+  speed_type: 1
+  frame_speed: 1
+  bounding_box_type: 0
+  bbox_left: 0
+  bbox_right: 15
+  bbox_bottom: 15
+  bbox_top: 0
+  sepmasks: 0
+
+s45_iCardBlue:
+  frames: 1
+  x: 0
+  y: 0
+  transparent: false
+  smooth: false
+  preload: false
+  speed_type: 1
+  frame_speed: 1
+  bounding_box_type: 0
+  bbox_left: 0
+  bbox_right: 15
+  bbox_bottom: 15
+  bbox_top: 0
+  sepmasks: 0
+
+s45_iCardGreen:
+  frames: 1
+  x: 0
+  y: 0
+  transparent: false
+  smooth: false
+  preload: false
+  speed_type: 1
+  frame_speed: 1
+  bounding_box_type: 0
+  bbox_left: 0
+  bbox_right: 15
+  bbox_bottom: 15
+  bbox_top: 0
+  sepmasks: 0
+
+s45_iCardRed:
+  frames: 1
+  x: 0
+  y: 0
+  transparent: false
+  smooth: false
+  preload: false
+  speed_type: 1
+  frame_speed: 1
+  bounding_box_type: 0
+  bbox_left: 0
+  bbox_right: 15
+  bbox_bottom: 15
+  bbox_top: 0
+  sepmasks: 0
+
+s45_iDarts:
+  frames: 1
+  x: 0
+  y: 0
+  transparent: false
+  smooth: false
+  preload: false
+  speed_type: 1
+  frame_speed: 1
+  bounding_box_type: 0
+  bbox_left: 0
+  bbox_right: 15
+  bbox_bottom: 15
+  bbox_top: 0
+  sepmasks: 0
+
+s45_iGrenade:
+  frames: 1
+  x: 0
+  y: 0
+  transparent: false
+  smooth: false
+  preload: false
+  speed_type: 1
+  frame_speed: 1
+  bounding_box_type: 0
+  bbox_left: 0
+  bbox_right: 15
+  bbox_bottom: 15
+  bbox_top: 0
+  sepmasks: 0
+
+s45_iMedal:
+  frames: 1
+  x: 0
+  y: 0
+  transparent: false
+  smooth: false
+  preload: false
+  speed_type: 1
+  frame_speed: 1
+  bounding_box_type: 0
+  bbox_left: 0
+  bbox_right: 15
+  bbox_bottom: 15
+  bbox_top: 0
+  sepmasks: 0
+
+s45_iStunNade:
+  frames: 1
+  x: 0
+  y: 0
+  transparent: false
+  smooth: false
+  preload: false
+  speed_type: 1
+  frame_speed: 1
+  bounding_box_type: 0
+  bbox_left: 0
+  bbox_right: 15
+  bbox_bottom: 15
+  bbox_top: 0
+  sepmasks: 0
+
+s45_iDartsVan:
+  frames: 1
+  x: 0
+  y: 0
+  transparent: false
+  smooth: false
+  preload: false
+  speed_type: 1
+  frame_speed: 1
+  bounding_box_type: 0
+  bbox_left: 0
+  bbox_right: 15
+  bbox_bottom: 15
+  bbox_top: 0
+  sepmasks: 0
+
+s45_iBulletsVan:
+  frames: 1
+  x: 0
+  y: 0
+  transparent: false
+  smooth: false
+  preload: false
+  speed_type: 1
+  frame_speed: 1
+  bounding_box_type: 0
+  bbox_left: 0
+  bbox_right: 15
+  bbox_bottom: 15
+  bbox_top: 0
+  sepmasks: 0

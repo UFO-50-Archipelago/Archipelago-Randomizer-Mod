@@ -1,0 +1,66 @@
+gml_GlobalScript_scr45_Meta:
+  - type: findreplace
+    find: |-
+      global.mGameMenuStyle[arg0] = 0;
+    code: |-
+      global.mGameMenuStyle[arg0] = 18;
+gml_Object_o45__pAsimov_Step_0:
+  - type: findreplace
+    find: |-
+      o45__Game.recoveriesExtra--;
+    code: |-
+      o45__Game.recoveriesExtraUsed++;
+gml_Object_o45__pHux_Alarm_10:
+  - type: findreplace
+    find: |-
+      o45__Game.recoveriesExtra--;
+    code: |-
+      o45__Game.recoveriesExtraUsed++;
+gml_Object_o45__pEngle_Other_7:
+  - type: findreplace
+    find: |-
+      o45__Game.recoveriesExtra--;
+    code: |-
+      o45__Game.recoveriesExtraUsed++;
+gml_Object_o45_ePyrat_Destroy_0:
+  - type: prepend
+    code: |-
+      collect_location(60);
+gml_Object_o45_eManiyak_Destroy_0:
+  - type: findprepend
+    find: |-
+      with (o45__pEngle)
+    code: |-
+      collect_location(61);
+gml_Object_o45_ePsycow_Destroy_0:
+  - type: findprepend
+    find: |-
+      with (o45__pEngle)
+    code: |-
+      collect_location(61);
+gml_Object_o45_eHackoon_Destroy_0:
+  - type: findprepend
+    find: |-
+      with (o45__pTop)
+    code: |-
+      collect_location(62);
+gml_Object_o45_eToad_Destroy_0:
+  - type: findprepend
+    find: |-
+      with (o45__pHux)
+    code: |-
+      collect_location(63);
+gml_Object_o45_eDoctor_Destroy_0:
+  - type: prepend
+    code: |-
+      collect_location(64);
+gml_Object_o45_eFinalTank_Destroy_0:
+  - type: prepend
+    code: |-
+      collect_location(65);
+gml_Object_o45_eNuke_Destroy_0:
+  - type: findprepend
+    find: |-
+      with (o45__pHux)
+    code: |-
+      collect_location(67);
